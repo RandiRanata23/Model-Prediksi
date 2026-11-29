@@ -55,3 +55,14 @@ skor = model.predict_proba(df_baru)[:, 1]   # df_baru: DataFrame mentah berkolom
 - **Endpoint:** `POST /predict`
 - **Header Wajib:** `x-api-key: rahasia-baf-2026`
 - **Parameter:** 24 fitur *mandatory* dan 6 fitur *optional* (fitur dengan kode data kosong `-1` di datasheet BAF).
+
+### Bukti Pengujian (Swagger UI)
+
+**1. Tampilan Awal Swagger UI (`/docs`)**
+![Swagger UI](screenshots/BAF_Fraud_API.png)
+
+**2. Request dengan `x-api-key` valid (`200 OK`)**
+![Swagger 200 OK](screenshots/swagger_200_ok.png)
+
+**3. Request tanpa `x-api-key` (`401 Unauthorized`)**
+![Swagger 401 Unauthorized](screenshots/swagger_401_unauthorized.png)
