@@ -38,3 +38,20 @@ skor = model.predict_proba(df_baru)[:, 1]   # df_baru: DataFrame mentah berkolom
 
 ## Isi repo
 `kasus_a_baf_fraud.ipynb` (notebook), `baf_utils.py` (fungsi bantu), `models/` (model, metadata, kurva ROC), `requirements.txt`.
+
+## Cara Menjalankan API (FastAPI)
+
+1. Install dependensi:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Jalankan server:
+   ```bash
+   uvicorn main:app --reload
+   ```
+3. Buka dokumentasi Swagger UI di `[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)` (spesifikasi OpenAPI tersedia di `openapi.json`).
+
+### Autentikasi & Endpoint
+- **Endpoint:** `POST /predict`
+- **Header Wajib:** `x-api-key: rahasia-baf-2026`
+- **Parameter:** 24 fitur *mandatory* dan 6 fitur *optional* (fitur dengan kode data kosong `-1` di datasheet BAF).
