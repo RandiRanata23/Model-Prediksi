@@ -1,0 +1,31 @@
+{
+  "model_name": "baf-lgbm",
+  "model_version": "1.0.0",
+  "threshold": 0.057893803977163136,
+  "kasus": "A - BAF Base, bulan 0-3",
+  "split": "latih bulan 0-2, validasi bulan 3 (waktu)",
+  "config": "besar",
+  "n_estimators": 300,
+  "seed": 42,
+  "valid": {
+    "tpr_at_fpr5": 0.5711206896551724,
+    "fpr_nyata": 0.04981142673728133,
+    "auc": 0.9132795643199771,
+    "average_precision": 0.15933461673322538,
+    "baseline_logreg_tpr_at_fpr5": 0.5387931034482759,
+    "titik_operasi": {
+      "flag_rate": 0.05418348797990933,
+      "tpr": 0.5675287356321839,
+      "fpr": 0.04941020702936928
+    }
+  },
+  "n_train": 397039,
+  "n_valid": 150936,
+  "versions": {
+    "python": "3.13.18",
+    "lightgbm": "4.6.0",
+    "sklearn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6"
+  }
+}
